@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nearby Place</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <style>
+      /* Estilo base del globo */
+      .marker-content {
+        background-color: #4f46e5;
+        color: white;
+        padding: 4px 8px;
+        border-radius: 12px;
+        font-weight: bold;
+        font-size: 13px;
+        text-align: center;
+        border: 2px solid white;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease; /* Animación suave */
+        white-space: nowrap;
+        overflow: hidden;
+        max-width: 100px;
+      }
+
+      /* El nombre de la tienda está oculto al principio */
+      .store-name {
+        display: none;
+        font-size: 10px;
+        display: block;
+        max-height: 0;
+        opacity: 0;
+        transition: all 0.3s ease;
+      }
+
+      /* EFECTO HOVER: Cuando pasas el mouse */
+      .marker-content:hover {
+        background-color: #10b981; /* Cambia a verde */
+        transform: scale(1.1); /* Se agranda un poquito */
+        max-width: 200px;
+      }
+
+      .marker-content:hover .store-name {
+        opacity: 1;
+        max-height: 20px;
+        margin-top: 2px;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+      }
+    </style>
+  </body>
+</html>
